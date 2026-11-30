@@ -1,6 +1,6 @@
 {
  "source": "https://dblp.org/pid/86/839.html",
- "checked": "2026-11-23",
+ "checked": "2026-11-30",
  "publications": [
   {
    "key": "conf/aaai/SantosCVSSPM26",
@@ -1276,7 +1276,7 @@
    "year": "2022",
    "type": "Preprint",
    "url": "https://doi.org/10.48550/ARXIV.2202.03390",
-   "pdf": "https://arxiv.org/pdf/2202.03390",
+   "pdf": "https://proceedings.mlr.press/v162/poklukar22a/poklukar22a.pdf",
    "cite": "poklukar22arxiv",
    "bib": "@article{poklukar22arxiv,\n  author       = {Petra Poklukar and\n                  Miguel Vasco and\n                  Hang Yin and\n                  Francisco S. Melo and\n                  Ana Paiva and\n                  Danica Kragic},\n  title        = {{GMC} - Geometric Multimodal Contrastive Representation Learning},\n  journal      = {CoRR},\n  volume       = {abs/2202.03390},\n  year         = {2022},\n  url          = {https://doi.org/10.48550/arXiv.2202.03390},\n  doi          = {10.48550/ARXIV.2202.03390},\n  eprinttype   = {arXiv},\n  eprint       = {2202.03390},\n}"
   },
