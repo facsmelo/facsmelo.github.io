@@ -1,6 +1,6 @@
 {
  "source": "https://dblp.org/pid/86/839.html",
- "checked": "2026-12-07",
+ "checked": "2026-12-14",
  "publications": [
   {
    "key": "conf/aaai/SantosCVSSPM26",
@@ -2014,7 +2014,7 @@
    "year": "2020",
    "type": "Conference",
    "url": "https://doi.org/10.1007/978-3-030-62056-1_3",
-   "pdf": "",
+   "pdf": "https://hal.science/hal-03831720v1/file/Explainable%20Agency%20by%20Revealing%20Suboptimality%20in%20Child-Robot%20Learning%20Scenarios.pdf",
    "cite": "tulli20icsr",
    "bib": "@inproceedings{tulli20icsr,\n  author       = {Silvia Tulli and\n                  Marta Couto and\n                  Miguel Vasco and\n                  Elmira Yadollahi and\n                  Francisco S. Melo and\n                  Ana Paiva},\n  editor       = {Alan R. Wagner and\n                  David Feil{-}Seifer and\n                  Kerstin Sophie Haring and\n                  Silvia Rossi and\n                  Thomas Emrys Williams and\n                  Hongsheng He and\n                  Shuzhi Sam Ge},\n  title        = {Explainable Agency by Revealing Suboptimality in Child-Robot Learning\n                  Scenarios},\n  booktitle    = {Social Robotics - 12th International Conference, {ICSR} 2020, Golden,\n                  CO, USA, November 14-18, 2020, Proceedings},\n  series       = {Lecture Notes in Computer Science},\n  volume       = {12483},\n  pages        = {23--35},\n  publisher    = {Springer},\n  year         = {2020},\n  url          = {https://doi.org/10.1007/978-3-030-62056-1\\_3},\n  doi          = {10.1007/978-3-030-62056-1\\_3},\n}"
   },
